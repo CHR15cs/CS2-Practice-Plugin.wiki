@@ -12,6 +12,8 @@
 `Spawning a bot at your current position and making it crouch. Known Issue: currently it looks like only the model is crouching but the hitbox is still standing.`<br>
 **.crouchboost**<br>
 `Spawning a bot at your current position and making it crouch. Teleporting yourself on top of it. Known Issue: currently it looks like only the model is crouching but the hitbox is still standing.`<br>
+
+## Grenade practice
 **.nades**<br>
 `Opening a chat menu, teleport yourself to pre-saved positions and learn grenade lineups.`<br>
 **.save (name) (description)->(Optional)**<br>
