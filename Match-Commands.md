@@ -8,14 +8,19 @@
 `Pauses the match. Both teams have to use .unpause to continue playing. Admin can force this by using .forceunpause`<br>
 **.unpause**<br>
 `Both teams need to confirm the unpause of the match, this can be forced by an admin using .forceunpause`<br>
+
+## ADMIN COMMANDS
 **.restart**<br>
-`Admin command. Restarting the match.`<br>
+`Restarting the match.`<br>
 **.warmup**<br>
-`Admin command. Loading warmup`<br>
+`Loading warmup`<br>
 **.forceready**<br>
-`Admin command. Starts the match immediately`<br>
+`Starts the match immediately`<br>
 **.forceunpause**<br>
-`Admin command. Unpauses the match immediately`<br>
+`Unpauses the match immediately`<br>
+**.backup**<br>
+`Loading backup menu, admin can restore rounds this way. Match will be automaticly paused.`<br>
+
 
 ## NOT WORKING YET
 **.coach**<br>
