@@ -19,16 +19,13 @@
 **.forceunpause**<br>
 `Unpauses the match immediately`<br>
 **.backup**<br>
-`Loading backup menu, admin can restore rounds this way. Match will be automaticly paused.`<br>
-
-
-## NOT WORKING YET
+`Loading backup menu, admin can restore rounds this way. Match will be automaticly paused. The number to select is the round you want to restore`<br>
+**.demo**<br>
+`Chat menu to configure demo recording rules. Demos can be manually or automaticly be recorded, uploaded and shared.`<br>
 **.coach**<br>
 `Moving player to coaching slot. Means coach gets killed everytime he spawns and no money penalty will be given.`<br>
 **.stopcoach**<br>
 `Moves the coach to player slot.`<br>
-**.demo**<br>
-`Chat menu to configure demo recording rules. Demos can be manually or automaticly be recorded, uploaded and shared.`<br>
 
 
 
