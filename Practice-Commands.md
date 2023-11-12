@@ -1,6 +1,10 @@
 # Commands available in the practice mode
 **.spawn (number)**<br>
 `Teleports to the spawn number of the current team.`<br>
+**.tspawn (number)**<br>
+`Teleports to the spawn number of the terrorist team.`<br>
+**.ctspawn (number)**<br>
+`Teleports to the spawn number of the counter terrorist team.`<br>
 **.watchme**<br>
 `Moves all players to spectator mode except the player who issued the command.`<br>
 ## Bot commands
