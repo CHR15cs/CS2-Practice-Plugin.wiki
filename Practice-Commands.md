@@ -18,3 +18,5 @@
 `Opening a chat menu, teleport yourself to pre-saved positions and learn grenade lineups.`<br>
 **.save (name) (description)->(Optional)**<br>
 `Save current position and viewing angle so other players have a easy time reproducing your lineups.`<br>
+**.clear**<br>
+`Clear smokes / molotovs`<br>
