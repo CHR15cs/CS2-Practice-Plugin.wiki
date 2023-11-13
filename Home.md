@@ -18,6 +18,7 @@ _00 / 01 etc. is the round you want to restore_<br>
 _If demo settings are on recording automatic and default server config does not add gotv, it will be added but map needs to be reloaded_<br>
 **.unready** _unready for each team_<br>
 **.coach** go to coach slot for team<br>
+_set clan tag COACH. Kills you everyround + sets money to 0_
 **.stopcoach** _stop coaching_<br>
 <br>
 To see all available commands for the match setup, see this [page](https://github.com/CHR15cs/CS2-Practice-Plugin/wiki/Match-Commands).
