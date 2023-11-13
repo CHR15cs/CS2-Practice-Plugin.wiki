@@ -8,8 +8,14 @@ Is to create an environment for teams or players to practice.
 ### Match
 Can be used for scrims / pugs. Supports automatic or manual demo recording. <br>
 **.demo** _to set demo recording configuration_<br>
+<img src="https://i.imgur.com/6oDhGQl.jpg" /><br>
+_Switch recording mode from automatic to manual. Start demo recording manually_<br>
 **.backup** _Backup Management system to restore rounds_<br>
+<img src="https://i.imgur.com/5cZPIGs.jpg" /><br>
+_00 / 01 etc. is the round you want to restore_<br>
 **.ready** _Ready up for each team_<br>
+<img src="https://i.imgur.com/IzXTcn3.jpg" /> <br>
+_If demo settings are on recording automatic and default server config does not add gotv, it will be added but map needs to be reloaded_<br>
 **.unready** _unready for each team_<br>
 **.coach** go to coach slot for team<br>
 **.stopcoach** _stop coaching_<br>
