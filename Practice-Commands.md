@@ -13,9 +13,9 @@
 **.boost**<br>
 `Spawning a bot at your position and teleporting yourself ontop of it.`<br>
 **.crouchbot**<br>
-`Spawning a bot at your current position and making it crouch. Known Issue: currently it looks like only the model is crouching but the hitbox is still standing.`<br>
+`Spawning a bot at your current position and making it crouch. `<br>
 **.crouchboost**<br>
-`Spawning a bot at your current position and making it crouch. Teleporting yourself on top of it. Known Issue: currently it looks like only the model is crouching but the hitbox is still standing.`<br>
+`Spawning a bot at your current position and making it crouch. Teleporting yourself on top of it.`<br>
 
 ## Grenade practice
 **.nades**<br>
@@ -23,6 +23,6 @@
 **.save (name) (description)->(Optional)**<br>
 `Save current position and viewing angle so other players have a easy time reproducing your lineups.`<br>
 **.remove (index)**<br>
-`Removes nade by index. To see which index your nade has, see .nades menu`
+`Removes nade by index. To see which index your nade has, see .nades menu`<br>
 **.clear**<br>
 `Clear smokes / molotovs`<br>
