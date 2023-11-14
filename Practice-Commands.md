@@ -26,3 +26,5 @@
 `Removes nade by index. To see which index your nade has, see .nades menu`<br>
 **.clear**<br>
 `Clear smokes / molotovs`<br>
+**.savelast (name)**<br>
+`Saving your last thrown grenade.`<br>
