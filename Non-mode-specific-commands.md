@@ -6,6 +6,10 @@ Such as: <br>
 **.rcon (command)**<br>
 `Execute commands on the server side` <br> 
 <br>
+**/rcon_password (password)**<br>
+**ATTENTION! Use / as command prefix because otherwhise, you're gonna leak the password!**<br>
+`If given password is correct. User will be temporarly added as admin` <br> 
+<br>
 **.map (mapname)**<br>
 `Change map to given parameter`<br>
 <br>
