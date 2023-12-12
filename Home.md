@@ -35,7 +35,10 @@ To see all available commands for the practice mode, see this [page](https://git
 **Colored smokes** <br>
 Smokes have the color of the player, so you always know who missed their instant window<br>
 <img src="https://i.imgur.com/HKzoj5A.jpg" width=500 heigth=500/>
-
+<br>
+### DryRun
+This mode is very similar to the match mode. Therefore all commands which are available in the match mode are available in the dryrun mode.<br>
+Further commands are available in the dryrun mode, such as .refill. To see all commands, go [here](https://github.com/CHR15cs/CS2-Practice-Plugin/wiki/DryRun-Commands).
 
 
 ### Retakes
