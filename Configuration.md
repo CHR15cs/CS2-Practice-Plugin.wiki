@@ -23,7 +23,8 @@ You will find it in _csgo/addons/counterstrikesharp/configs/plugins/CSPracc_ <br
   },
   "StandardMode": 1,
   "AdminRequirement": false,
-  "ConfigVersion": 2
+  "MapChangeDelay": 5,
+  "ConfigVersion": 3
 }
 ```
 <br>
