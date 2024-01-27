@@ -53,6 +53,9 @@
 `.throw 'tag'` _Throw your last projectile or if you pass a tag then throw all nades using this tag._<br>
 
 ## Bot Mimic
+**Does currently only record movement and grenades.<br> 
+Replaying is very laggy because we only teleport the bot each tick to the destination.<br> 
+As soon as we find a decent way to do this it will change.**<br>
 `.mimic` _Open mimic menu._<br>
 `.createreplay 'set name'` _Create new replay set._<br>
 `.record 'role name'` _Starts recording role._<br>
