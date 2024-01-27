@@ -50,4 +50,12 @@
 `.last` _Go to the last position where you threw a nade form._<br>
 `.back` _Go back in your nade history._<br>
 `.forward` _Go forward in your nade history._<br>
-`.throw` _Throw your last projectile. DOES NOT WORK WITH SMOKES._<br>
+`.throw 'tag'` _Throw your last projectile or if you pass a tag then throw all nades using this tag._<br>
+
+## Bot Mimic
+`.mimic` _Open mimic menu._<br>
+`.createreplay 'set name'` _Create new replay set._<br>
+`.record 'role name'` _Starts recording role._<br>
+`.stoprecord` _Stops recording role. DOES NOT SAVE IT._<br>
+`.storereplay` _Storing last recorded replay._<br>
+`.replays` _Show all existing replays._<br>
