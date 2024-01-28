@@ -52,6 +52,7 @@
 `.back` _Go back in your nade history._<br>
 `.forward` _Go forward in your nade history._<br>
 `.throw 'tag'` _Throw your last projectile or if you pass a tag then throw all nades using this tag._<br>
+`.throw id:<id>` _Pass id to throw the grenade using the id instantly_
 
 ## Bot Mimic
 **Does currently only record movement and grenades.<br> 
