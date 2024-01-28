@@ -39,6 +39,7 @@
 `.savelast 'name'` _Saving your last thrown grenade._<br>
 `.rename 'new name'` _Renaming your last loaded or saved nade. To select a specific nade use .editnade_<br>
 `.desc 'description'` _Adding specified description to the currently selected nade._<br>
+`.delay'time in seconds'` _Adding delay to the currently selected nade. Nade will be delayed when using .throw_<br>
 `.addtag 'tag'` _Add specified tag to your current nade._<br>
 `.removetag 'tag'` _Remove specified tag from your current nade._<br>
 `.deletetag 'tag'` _Delete tag from ALL of your nades._<br>
