@@ -25,7 +25,7 @@ You will find it in _csgo/addons/counterstrikesharp/configs/plugins/CSPracc_ <br
   "AdminRequirement": false,
   "MapChangeDelay": 5,
   "UsePersonalNadeMenu": false,
-  "ConfigVersion": 3
+  "ConfigVersion": 4
 }
 ```
 <br>
